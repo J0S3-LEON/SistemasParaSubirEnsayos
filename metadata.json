@@ -1,0 +1,6 @@
+{
+  "name": "Archivo Académico Estudiantil",
+  "description": "Plataforma abierta para publicar, leer y descargar ensayos académicos estudiantiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

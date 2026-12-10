@@ -1,0 +1,1026 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio — Archivo Académico Estudiantil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="11017b8b42de77ca===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'header-indigo': '#261E4A',
+        'on-header-indigo': '#FFFFFF',
+        'accent-teal': '#007A87',
+        'on-accent-teal': '#FFFFFF',
+        'accent-teal-soft': '#E0F4F6',
+        'on-accent-teal-soft': '#005A64',
+        'accent-olive': '#6B8E1A',
+        'on-accent-olive': '#1B1B1B',
+        'accent-olive-soft': '#F1F6E0',
+        'on-accent-olive-soft': '#49630D',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#1F2937',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4B3B78',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#007A87',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0F4F6',
+        'light-on-secondary-container': '#005A64',
+        'light-tertiary': '#49630D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F1F6E0',
+        'light-on-tertiary-container': '#49630D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FC',
+        'light-on-background': '#1D1A23',
+        'light-surface': '#F8F9FC',
+        'light-surface-dim': '#E7E0EC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F8',
+        'light-surface-container': '#EDEFF5',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D8DCE6',
+        'light-on-surface': '#1D1A23',
+        'light-surface-variant': '#E8DFF2',
+        'light-on-surface-variant': '#4A4453',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#322F38',
+        'light-inverse-on-surface': '#F6EEFB',
+        'light-inverse-primary': '#D3BBFF',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#5B21B6',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#D3BBFE',
+        'dark-on-secondary': '#38255D',
+        'dark-secondary-container': '#503C76',
+        'dark-on-secondary-container': '#EBDDFF',
+        'dark-tertiary': '#FFB68B',
+        'dark-on-tertiary': '#522300',
+        'dark-tertiary-container': '#783600',
+        'dark-on-tertiary-container': '#FFDBC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15121A',
+        'dark-on-background': '#E7E0EC',
+        'dark-surface': '#15121A',
+        'dark-surface-dim': '#15121A',
+        'dark-surface-bright': '#3B3741',
+        'dark-surface-container-lowest': '#100D15',
+        'dark-surface-container-low': '#1D1A23',
+        'dark-surface-container': '#211E27',
+        'dark-surface-container-high': '#2C2831',
+        'dark-surface-container-highest': '#37333C',
+        'dark-on-surface': '#E7E0EC',
+        'dark-surface-variant': '#4A4453',
+        'dark-on-surface-variant': '#CCC3D6',
+        'dark-outline': '#958E9F',
+        'dark-outline-variant': '#4A4453',
+        'dark-inverse-surface': '#E7E0EC',
+        'dark-inverse-on-surface': '#322F38',
+        'dark-inverse-primary': '#713DCC',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Fira Code"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div id="top" class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Header (Purple reserved for Header, Footer, and Buttons) -->
+    <header class="bg-header-indigo text-on-header-indigo sticky top-0 z-30 shadow-sm">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="../portal-ensayos/PortalEnsayosAcademicos.html" class="font-headline text-headline-md text-on-header-indigo tracking-tight hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="headline-md">Archivo de Ensayos</span>
+          </a>
+          <div class="flex flex-wrap items-center gap-gutter-md font-body text-body-md text-on-header-indigo/80">
+            <span class="inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+              <span data-design-text-token="body-md">Lectura abierta al público</span>
+            </span>
+            <span class="hidden sm:inline text-on-header-indigo/40">·</span>
+            <span class="hidden sm:inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="body-md">Publicación de ensayos estudiantiles</span>
+            </span>
+          </div>
+        </div>
+
+        <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../portal-ensayos/PortalEnsayosAcademicos.html" aria-current="page" class="font-body text-label-lg text-on-header-indigo font-semibold underline underline-offset-4">
+            <span data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="../portal-ensayos-catalogo/EnsayosCatalogo.html" class="font-body text-label-lg text-on-header-indigo/85 hover:text-on-header-indigo hover:underline underline-offset-4 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Ensayos</span>
+          </a>
+          <a href="../portal-estudiantes/EstudiantesAutores.html" class="font-body text-label-lg text-on-header-indigo/85 hover:text-on-header-indigo hover:underline underline-offset-4 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Estudiantes</span>
+          </a>
+
+          <div id="nav-auth-area" class="flex items-center gap-gutter-sm">
+            <button id="btn-open-login" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+              <span data-design-text-token="label-lg">Acceso estudiantes</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Recommended Essays Cover Carousel (3 recommended essays rotating every 2 seconds) -->
+      <section id="recomendados" class="max-w-6xl mx-auto px-gutter-lg pt-gutter-xl pb-gutter-xl">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h1 class="font-headline text-headline-lg text-light-primary">
+              <span data-design-text-token="headline-lg">Ensayos recomendados</span>
+            </h1>
+            <div class="flex items-center">
+              <span class="w-10 h-1 bg-accent-teal rounded-l-full"></span>
+              <span class="w-10 h-1 bg-accent-olive rounded-r-full"></span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <span id="carousel-counter" class="font-label text-label-sm text-light-outline tabular-nums">1 / 3</span>
+            <button id="carousel-prev" type="button" aria-label="Ensayo recomendado anterior" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+            </button>
+            <button id="carousel-next" type="button" aria-label="Siguiente ensayo recomendado" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Featured Essay Cover Card -->
+        <div id="recommended-carousel" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left: Editorial Cover Card Preview -->
+          <div class="lg:col-span-5">
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between min-h-64 gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span id="rec-cover-category" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded bg-accent-teal-soft text-on-accent-teal-soft">Ingeniería Web</span>
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-on-accent-olive-soft">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock_open</span>
+                  <span>Acceso abierto</span>
+                </span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm py-gutter-md border-y border-light-outline-variant">
+                <div class="w-11 h-11 rounded-full bg-accent-olive-soft text-on-accent-olive-soft flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+                </div>
+                <p id="rec-cover-title" class="font-headline text-title-lg text-light-primary text-balance">
+                  Accesibilidad web en portales universitarios de código abierto
+                </p>
+              </div>
+
+              <div class="flex items-center justify-between font-label text-label-sm text-light-on-surface-variant">
+                <span id="rec-cover-author">José León Cárdenas</span>
+                <span id="rec-cover-meta" class="tabular-nums">PDF · 9 págs.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Essay Details & Actions -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-accent-olive-soft text-on-accent-olive-soft font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">star</span>
+                <span>LECTURA DESTACADA</span>
+              </span>
+              <span id="rec-date" class="font-label text-label-sm text-light-outline tabular-nums">04 dic 2026</span>
+            </div>
+
+            <h2 id="rec-title" class="font-headline text-headline-md text-light-primary text-balance">
+              Accesibilidad web en portales universitarios de código abierto
+            </h2>
+
+            <p id="rec-author-line" class="font-body text-title-md text-accent-teal">
+              Por José León Cárdenas
+            </p>
+
+            <p id="rec-abstract" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Análisis comparativo del cumplimiento de las pautas WCAG 2.2 en repositorios académicos estudiantiles, proponiendo patrones de contraste y navegación por teclado sin dependencias pesadas.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <button id="rec-btn-view" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Visualizar ensayo</span>
+              </button>
+              <button id="rec-btn-download" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-success text-on-success font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                <span data-design-text-token="label-lg">Descargar PDF</span>
+              </button>
+              <button id="hero-student-login-trigger" type="button" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-accent-teal hover:underline underline-offset-4">
+                <span>¿Eres estudiante? Sube tu ensayo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+
+            <!-- Carousel Dots -->
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs" role="tablist" aria-label="Seleccionar ensayo recomendado">
+              <button type="button" data-slide-dot="0" aria-label="Recomendado 1" class="w-8 h-2 rounded-full bg-accent-teal transition-colors duration-state-change"></button>
+              <button type="button" data-slide-dot="1" aria-label="Recomendado 2" class="w-3 h-2 rounded-full bg-light-surface-container-highest transition-colors duration-state-change"></button>
+              <button type="button" data-slide-dot="2" aria-label="Recomendado 3" class="w-3 h-2 rounded-full bg-light-surface-container-highest transition-colors duration-state-change"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Student Admin Workspace (hidden for public; visible only when logged in) -->
+      <section id="student-admin-panel" class="hidden max-w-6xl mx-auto px-gutter-lg pb-gutter-xl" aria-label="Panel de administración del estudiante">
+        <div class="bg-light-surface-container-lowest border border-accent-teal rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-accent-teal">SESIÓN ACTIVA · ADMINISTRACIÓN PERSONAL</span>
+              <h2 class="font-headline text-headline-md text-light-primary">
+                Panel de <span id="admin-student-name">Estudiante</span>
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Sube nuevos ensayos académicos o administra únicamente los documentos que tú has publicado.
+              </p>
+            </div>
+            <button id="btn-logout" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+              <span data-design-text-token="label-lg">Cerrar sesión</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+            <form id="upload-essay-form" class="lg:col-span-6 flex flex-col gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg">
+              <h3 class="font-headline text-title-lg text-light-primary flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-accent-teal" aria-hidden="true">publish</span>
+                <span data-design-text-token="title-lg">Subir nuevo ensayo</span>
+              </h3>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Título del ensayo</span>
+                <input id="essay-title-input" type="text" required placeholder="Ej. Arquitectura limpia en aplicaciones educativas" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-accent-teal focus:ring-1 focus:ring-accent-teal">
+              </label>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Área temática</span>
+                  <select id="essay-category-input" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-accent-teal focus:ring-1 focus:ring-accent-teal">
+                    <option value="Ingeniería Web">Ingeniería Web</option>
+                    <option value="Ética y Sociedad">Ética y Sociedad</option>
+                    <option value="Educación Digital">Educación Digital</option>
+                    <option value="Inteligencia Artificial">Inteligencia Artificial</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Archivo del documento (PDF)</span>
+                  <input id="essay-file-input" type="file" accept=".pdf,.doc,.docx,.txt" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface-variant file:mr-gutter-sm file:py-gutter-xs file:px-gutter-sm file:rounded file:border-0 file:bg-accent-teal-soft file:text-on-accent-teal-soft file:font-body file:text-label-lg">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Resumen académico</span>
+                <textarea id="essay-abstract-input" rows="3" required placeholder="Describe brevemente la tesis central, metodología y conclusiones del ensayo..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-accent-teal focus:ring-1 focus:ring-accent-teal"></textarea>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Contenido para lectura en línea</span>
+                <textarea id="essay-content-input" rows="4" placeholder="Pega aquí el texto completo o extracto principal para visualizarlo en el lector web..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-accent-teal focus:ring-1 focus:ring-accent-teal"></textarea>
+              </label>
+
+              <div class="flex justify-end pt-gutter-xs">
+                <button type="submit" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_upload</span>
+                  <span data-design-text-token="label-lg">Publicar ensayo</span>
+                </button>
+              </div>
+            </form>
+
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h3 class="font-headline text-title-lg text-light-primary">Mis ensayos publicados</h3>
+                <span id="admin-own-count" class="font-label text-label-sm text-light-outline tabular-nums">0 documentos</span>
+              </div>
+              <div id="admin-own-list" class="flex flex-col gap-gutter-sm"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Publications Grid (styled after reference image-a24bb3.png) -->
+      <section id="ensayos" class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg text-light-primary">
+              <span data-design-text-token="headline-lg">Publicaciones recientes</span>
+            </h2>
+            <div class="flex items-center">
+              <span class="w-10 h-1 bg-accent-teal rounded-l-full"></span>
+              <span class="w-10 h-1 bg-accent-olive rounded-r-full"></span>
+            </div>
+          </div>
+
+          <a href="../portal-ensayos-catalogo/EnsayosCatalogo.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-accent-teal hover:underline underline-offset-4">
+            <span>Ver todas las publicaciones</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div id="essays-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Rendered dynamically -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Institutional Footer (styled after reference image-cf785e.png, in purple) -->
+    <footer class="bg-header-indigo text-on-header-indigo">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Top footer bar -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-on-header-indigo/20 pb-gutter-md">
+          <p class="font-body text-body-md text-on-header-indigo/90">
+            © 2026 Archivo Académico Estudiantil. Todos los derechos reservados.
+          </p>
+          <div class="flex items-center gap-gutter-lg">
+            <a href="../portal-ensayos-catalogo/EnsayosCatalogo.html" class="font-body text-body-md text-on-header-indigo underline underline-offset-4 hover:opacity-80">
+              Mapa del Sitio
+            </a>
+            <a href="#top" aria-label="Volver al inicio" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary-container text-light-on-primary-container hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">keyboard_arrow_up</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3-column institutional contact details -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl font-body text-body-md text-on-header-indigo/85">
+          <div class="flex flex-col gap-gutter-xs">
+            <p>Plataforma abierta para publicar y leer ensayos académicos.</p>
+            <p>Lectura y descarga libre para todo el público.</p>
+            <a href="../portal-estudiantes/EstudiantesAutores.html" class="text-on-header-indigo underline underline-offset-4 hover:opacity-80 self-start">
+              Directorio de autores
+            </a>
+            <div class="flex items-center gap-gutter-md pt-gutter-sm text-on-header-indigo/80">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">rss_feed</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="font-semibold text-on-header-indigo">Soporte de envíos:</p>
+            <p>ensayos@archivodeensayos.org</p>
+            <p>Consultas sobre formato PDF y lectura en línea</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="font-semibold text-on-header-indigo">Comunidad de autores:</p>
+            <p>Publicación abierta para estudiantes</p>
+            <p>soporte@archivodeensayos.org</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast feedback -->
+    <div id="toast-banner" role="status" aria-live="polite" class="hidden fixed bottom-6 left-6 z-40 items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-header-indigo text-on-header-indigo shadow-lg">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">download_done</span>
+      <span id="toast-message" class="font-body text-label-lg">Descarga iniciada</span>
+    </div>
+
+    <!-- MODAL 1: Inline Essay Viewer -->
+    <dialog id="viewer-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="viewer-modal-title" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-0 max-w-4xl w-full backdrop:bg-light-inverse-surface/60">
+      <header class="flex items-start justify-between gap-gutter-md px-gutter-xl py-gutter-lg border-b border-light-outline-variant bg-light-surface-container-lowest">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span id="viewer-category" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded bg-accent-teal-soft text-on-accent-teal-soft">Categoría</span>
+            <span id="viewer-meta" class="font-label text-label-sm text-light-outline tabular-nums">PDF · 8 págs.</span>
+          </div>
+          <h2 id="viewer-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Título del ensayo</h2>
+          <p id="viewer-author-date" data-design-text-token="body-md" class="font-body text-body-md text-accent-teal">Por Autor · Fecha</p>
+        </div>
+        <button id="btn-close-viewer" type="button" aria-label="Cerrar visor de ensayo" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container hover:opacity-90">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="p-gutter-xl bg-light-surface-container-low max-h-[65vh] overflow-y-auto">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl shadow-sm max-w-3xl mx-auto flex flex-col gap-gutter-md">
+          <div class="border-b border-light-outline-variant pb-gutter-md">
+            <p class="font-label text-label-sm text-accent-teal mb-gutter-xs">RESUMEN</p>
+            <p id="viewer-abstract" class="font-body text-body-md text-light-on-surface-variant italic text-pretty"></p>
+          </div>
+          <div id="viewer-body" class="flex flex-col gap-gutter-md font-body text-body-lg text-light-on-surface text-pretty leading-relaxed"></div>
+        </article>
+      </div>
+
+      <footer class="flex flex-wrap items-center justify-between gap-gutter-md px-gutter-xl py-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant">
+        <span class="font-body text-body-md text-light-outline">Lectura directa integrada en la página web</span>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="btn-viewer-close-footer" type="button" class="px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90">
+            <span data-design-text-token="label-lg">Cerrar</span>
+          </button>
+          <button id="btn-viewer-download" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-success text-on-success font-body text-label-lg hover:opacity-90">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Descargar PDF</span>
+          </button>
+        </div>
+      </footer>
+    </dialog>
+
+    <!-- MODAL 2: Student Login -->
+    <dialog id="login-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="login-modal-title" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-0 max-w-md w-full backdrop:bg-light-inverse-surface/60">
+      <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="login-modal-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Inicio de sesión estudiantil</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Exclusivo para que cada estudiante publique y administre sus ensayos.</p>
+        </div>
+        <button id="btn-close-login" type="button" aria-label="Cerrar inicio de sesión" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container hover:opacity-90">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <form id="login-form" class="p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-accent-teal">ACCESO RÁPIDO (2 ESTUDIANTES)</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <button type="button" data-quick-login="jose" class="px-gutter-sm py-gutter-xs rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              José León
+            </button>
+            <button type="button" data-quick-login="lucia" class="px-gutter-sm py-gutter-xs rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              Lucía Mendoza
+            </button>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-lg text-light-on-surface">Correo institucional</span>
+          <input id="login-email" type="email" required placeholder="jose.leon@universidad.edu" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-accent-teal focus:ring-1 focus:ring-accent-teal">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-lg text-light-on-surface">Contraseña</span>
+          <input id="login-password" type="password" required placeholder="••••••••" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-accent-teal focus:ring-1 focus:ring-accent-teal">
+        </label>
+
+        <p id="login-error" class="hidden font-body text-body-md text-light-error" role="alert">
+          Credenciales no reconocidas. Usa uno de los accesos rápidos o verifica tu correo.
+        </p>
+
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+          <button id="btn-cancel-login" type="button" class="px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90">
+            Cancelar
+          </button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90">
+            Ingresar al panel
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- MODAL 3: Confirmation Popup -->
+    <dialog id="confirm-popup" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" aria-labelledby="confirm-popup-title" aria-describedby="confirm-popup-body" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-gutter-xl max-w-sm w-full text-center backdrop:bg-light-inverse-surface/50">
+      <header class="flex flex-col items-center gap-gutter-sm mb-gutter-md">
+        <span class="material-symbols-outlined text-headline-lg text-on-accent-olive-soft" aria-hidden="true">check_circle</span>
+        <h2 id="confirm-popup-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">¡Ensayo publicado!</h2>
+      </header>
+      <div id="confirm-popup-body" class="mb-gutter-lg">
+        <p class="font-body text-body-md text-light-on-surface-variant">El documento ya está disponible para que el público lo visualice y descargue.</p>
+      </div>
+      <footer class="flex justify-center">
+        <button id="btn-confirm-ok" type="button" class="px-gutter-xl py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Aceptar</span>
+        </button>
+      </footer>
+    </dialog>
+
+  </div>
+
+  <script>
+    (function () {
+      const STUDENTS = {
+        jose: { id: 'jose', name: 'José León Cárdenas', email: 'jose.leon@universidad.edu' },
+        lucia: { id: 'lucia', name: 'Lucía Mendoza Paredes', email: 'lucia.mendoza@universidad.edu' }
+      };
+
+      const INITIAL_ESSAYS = [
+        {
+          id: 'ess-1',
+          authorId: 'jose',
+          authorName: 'José León Cárdenas',
+          title: 'Accesibilidad web en portales universitarios de código abierto',
+          category: 'Ingeniería Web',
+          date: '2026',
+          fileName: 'Accesibilidad_Web_Jose_Leon.pdf',
+          fileMeta: 'PDF · 9 págs.',
+          abstract: 'Análisis comparativo del cumplimiento de las pautas WCAG 2.2 en repositorios académicos estudiantiles, proponiendo patrones de contraste y navegación por teclado.',
+          sections: [
+            { heading: '1. Introducción', text: 'Los portales académicos construidos por estudiantes suelen priorizar la entrega funcional rápida por encima de la accesibilidad estructural. Garantizar que cualquier lector pueda consultar ensayos mediante lectores de pantalla o navegación por teclado es un requisito esencial.' },
+            { heading: '2. Metodología', text: 'Se auditaron doce sitios web de portafolios y repositorios estudiantiles evaluando jerarquía semántica HTML5, contraste cromático mínimo de 4.5:1 y soporte de foco visible.' },
+            { heading: '3. Conclusiones', text: 'La adopción de tokens de color validados y modales nativos reduce en un 68 % las barreras de lectura sin incrementar la complejidad del mantenimiento.' }
+          ]
+        },
+        {
+          id: 'ess-2',
+          authorId: 'lucia',
+          authorName: 'Lucía Mendoza Paredes',
+          title: 'Ética algorítmica y evaluación automatizada en la educación superior',
+          category: 'Ética y Sociedad',
+          date: '2026',
+          fileName: 'Etica_Algoritmica_Lucia_Mendoza.pdf',
+          fileMeta: 'PDF · 12 págs.',
+          abstract: 'Reflexión crítica sobre el uso de modelos de lenguaje en la retroalimentación de ensayos universitarios y los criterios de transparencia necesarios.',
+          sections: [
+            { heading: '1. Planteamiento', text: 'La incorporación acelerada de sistemas automatizados para calificar redacción académica plantea interrogantes sobre sesgos lingüísticos y pérdida de diálogo formativo.' },
+            { heading: '2. Transparencia', text: 'Proponemos un marco de declaratoria abierta donde cada ensayo publicado documente las herramientas de apoyo utilizadas.' }
+          ]
+        },
+        {
+          id: 'ess-3',
+          authorId: 'jose',
+          authorName: 'José León Cárdenas',
+          title: 'Arquitectura modular sin frameworks para aplicaciones web ligeras',
+          category: 'Ingeniería Web',
+          date: '2026',
+          fileName: 'Arquitectura_Modular_Jose_Leon.pdf',
+          fileMeta: 'PDF · 7 págs.',
+          abstract: 'Estudio práctico sobre cómo estructurar interfaces rápidas y mantenibles con HTML5, CSS moderno y JavaScript nativo en redes universitarias.',
+          sections: [
+            { heading: '1. Contexto técnico', text: 'En repositorios de lectura documental, la latencia inicial determina si un usuario abandona la consulta desde dispositivos móviles.' },
+            { heading: '2. Resultados', text: 'Al eliminar dependencias innecesarias, el tiempo hasta el primer renderizado útil descendió por debajo de los 300 milisegundos.' }
+          ]
+        }
+      ];
+
+      let essays = [];
+      let currentUser = null;
+      try {
+        const saved = localStorage.getItem('academic_essays_v1');
+        essays = saved ? JSON.parse(saved) : INITIAL_ESSAYS.slice();
+        const savedUser = localStorage.getItem('academic_session_v1');
+        if (savedUser && STUDENTS[savedUser]) currentUser = STUDENTS[savedUser];
+      } catch (e) {
+        essays = INITIAL_ESSAYS.slice();
+      }
+
+      let recommendedIndex = 0;
+      let carouselPaused = false;
+      let currentViewingEssayId = null;
+
+      const essaysGrid = document.getElementById('essays-grid');
+      const navAuthArea = document.getElementById('nav-auth-area');
+      const adminPanel = document.getElementById('student-admin-panel');
+      const adminStudentName = document.getElementById('admin-student-name');
+      const adminOwnList = document.getElementById('admin-own-list');
+      const adminOwnCount = document.getElementById('admin-own-count');
+      const viewerModal = document.getElementById('viewer-modal');
+      const loginModal = document.getElementById('login-modal');
+      const confirmPopup = document.getElementById('confirm-popup');
+      const toastBanner = document.getElementById('toast-banner');
+      const toastMessage = document.getElementById('toast-message');
+
+      function persistEssays() {
+        try { localStorage.setItem('academic_essays_v1', JSON.stringify(essays)); } catch (e) {}
+      }
+
+      function persistSession() {
+        try {
+          if (currentUser) localStorage.setItem('academic_session_v1', currentUser.id);
+          else localStorage.removeItem('academic_session_v1');
+        } catch (e) {}
+      }
+
+      function showToast(msg) {
+        toastMessage.textContent = msg;
+        toastBanner.classList.remove('hidden');
+        toastBanner.classList.add('flex');
+        window.clearTimeout(showToast._t);
+        showToast._t = window.setTimeout(function () {
+          toastBanner.classList.add('hidden');
+          toastBanner.classList.remove('flex');
+        }, 3200);
+      }
+
+      function escapeHtml(str) {
+        return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function renderCarousel() {
+        const recommended = essays.slice(0, 3);
+        if (recommended.length === 0) return;
+        const item = recommended[recommendedIndex % recommended.length];
+
+        document.getElementById('carousel-counter').textContent = ((recommendedIndex % recommended.length) + 1) + ' / ' + recommended.length;
+        document.getElementById('rec-cover-category').textContent = item.category;
+        document.getElementById('rec-cover-title').textContent = item.title;
+        document.getElementById('rec-cover-author').textContent = item.authorName;
+        document.getElementById('rec-cover-meta').textContent = item.fileMeta;
+        document.getElementById('rec-date').textContent = item.date;
+        document.getElementById('rec-title').textContent = item.title;
+        document.getElementById('rec-author-line').textContent = 'Por ' + item.authorName;
+        document.getElementById('rec-abstract').textContent = item.abstract;
+
+        document.getElementById('rec-btn-view').onclick = function () { openEssayViewer(item.id); };
+        document.getElementById('rec-btn-download').onclick = function () { triggerEssayDownload(item.id); };
+
+        document.querySelectorAll('[data-slide-dot]').forEach(function (dot, idx) {
+          const active = idx === (recommendedIndex % recommended.length);
+          dot.className = active
+            ? 'w-8 h-2 rounded-full bg-accent-teal transition-colors duration-state-change'
+            : 'w-3 h-2 rounded-full bg-light-surface-container-highest transition-colors duration-state-change';
+        });
+      }
+
+      function renderRecentEssays() {
+        essaysGrid.innerHTML = '';
+        essays.slice(0, 3).forEach(function (essay) {
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full';
+
+          card.innerHTML =
+            '<div class="flex flex-col gap-gutter-sm">' +
+              '<div class="flex flex-wrap items-center justify-between gap-gutter-xs">' +
+                '<span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded bg-accent-teal-soft text-on-accent-teal-soft">' + escapeHtml(essay.category) + '</span>' +
+                '<span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-on-accent-olive-soft">' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">lock_open</span>' +
+                  '<span>Acceso abierto</span>' +
+                '</span>' +
+              '</div>' +
+              '<div class="flex items-start gap-gutter-sm pt-gutter-xs">' +
+                '<div class="w-10 h-10 rounded-full bg-accent-olive-soft text-on-accent-olive-soft flex items-center justify-center shrink-0">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>' +
+                '</div>' +
+                '<h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary text-balance">' + escapeHtml(essay.title) + '</h3>' +
+              '</div>' +
+              '<div class="flex items-center gap-gutter-xs font-body text-body-md text-light-outline">' +
+                '<span class="material-symbols-outlined text-body-md text-accent-teal" aria-hidden="true">calendar_today</span>' +
+                '<span class="tabular-nums">' + escapeHtml(essay.date) + ' · ' + escapeHtml(essay.authorName) + '</span>' +
+              '</div>' +
+              '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">' + escapeHtml(essay.abstract) + '</p>' +
+            '</div>' +
+            '<footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">' +
+              '<button type="button" data-action="view" data-id="' + essay.id + '" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary-container font-body text-label-lg rounded hover:opacity-90 transition-opacity duration-state-change">' +
+                '<span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>' +
+                '<span>Visualizar</span>' +
+              '</button>' +
+              '<button type="button" data-action="download" data-id="' + essay.id + '" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-success text-on-success font-body text-label-lg rounded hover:opacity-90 transition-opacity duration-state-change">' +
+                '<span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>' +
+                '<span>Descargar</span>' +
+              '</button>' +
+            '</footer>';
+
+          essaysGrid.appendChild(card);
+        });
+      }
+
+      function renderAdminPanel() {
+        if (!currentUser) {
+          adminPanel.classList.add('hidden');
+          navAuthArea.innerHTML =
+            '<button id="btn-open-login" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">' +
+              '<span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>' +
+              '<span data-design-text-token="label-lg">Acceso estudiantes</span>' +
+            '</button>';
+          document.getElementById('btn-open-login').addEventListener('click', openLoginModal);
+          return;
+        }
+
+        adminPanel.classList.remove('hidden');
+        adminStudentName.textContent = currentUser.name;
+        navAuthArea.innerHTML =
+          '<span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-lg">' +
+            '<span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>' +
+            '<span>' + escapeHtml(currentUser.name) + '</span>' +
+          '</span>';
+
+        const ownEssays = essays.filter(function (e) { return e.authorId === currentUser.id; });
+        adminOwnCount.textContent = ownEssays.length + (ownEssays.length === 1 ? ' documento' : ' documentos');
+        adminOwnList.innerHTML = '';
+
+        ownEssays.forEach(function (essay) {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-low';
+          row.innerHTML =
+            '<div class="flex flex-col gap-gutter-xs min-w-0">' +
+              '<p class="font-body text-title-md text-light-primary truncate">' + escapeHtml(essay.title) + '</p>' +
+              '<span class="font-label text-label-sm text-light-outline tabular-nums">' + escapeHtml(essay.category) + ' · ' + escapeHtml(essay.date) + '</span>' +
+            '</div>' +
+            '<div class="flex items-center gap-gutter-xs shrink-0">' +
+              '<button type="button" data-admin-view="' + essay.id + '" aria-label="Visualizar ensayo" class="p-gutter-xs rounded bg-light-primary-container text-light-on-primary-container hover:opacity-90">' +
+                '<span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>' +
+              '</button>' +
+              '<button type="button" data-admin-delete="' + essay.id + '" aria-label="Eliminar ensayo" class="p-gutter-xs rounded bg-light-error text-light-on-error hover:opacity-90">' +
+                '<span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>' +
+              '</button>' +
+            '</div>';
+          adminOwnList.appendChild(row);
+        });
+      }
+
+      function openEssayViewer(essayId) {
+        const essay = essays.find(function (e) { return e.id === essayId; });
+        if (!essay) return;
+        currentViewingEssayId = essay.id;
+        document.getElementById('viewer-category').textContent = essay.category;
+        document.getElementById('viewer-meta').textContent = essay.fileMeta;
+        document.getElementById('viewer-modal-title').textContent = essay.title;
+        document.getElementById('viewer-author-date').textContent = 'Por ' + essay.authorName + ' · ' + essay.date;
+        document.getElementById('viewer-abstract').textContent = essay.abstract;
+
+        const bodyEl = document.getElementById('viewer-body');
+        bodyEl.innerHTML = '';
+        essay.sections.forEach(function (sec) {
+          const block = document.createElement('section');
+          block.className = 'flex flex-col gap-gutter-xs';
+          block.innerHTML =
+            '<h3 class="font-headline text-title-lg text-light-primary">' + escapeHtml(sec.heading) + '</h3>' +
+            '<p class="font-body text-body-lg text-light-on-surface">' + escapeHtml(sec.text) + '</p>';
+          bodyEl.appendChild(block);
+        });
+        viewerModal.showModal();
+      }
+
+      function triggerEssayDownload(essayId) {
+        const essay = essays.find(function (e) { return e.id === essayId; });
+        if (!essay) return;
+        showToast('Descargando ' + essay.fileName + ' (' + essay.fileMeta + ')');
+      }
+
+      function openLoginModal() {
+        document.getElementById('forgot-help').classList.add('hidden');
+        loginModal.showModal();
+      }
+
+      function loginWithEmail(email) {
+        const localPart = email.split('@')[0] || 'estudiante';
+        const displayName = localPart
+          .split(/[._-]+/)
+          .filter(Boolean)
+          .map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); })
+          .join(' ');
+        currentUser = {
+          id: localPart.replace(/[^a-z0-9]/g, ''),
+          name: displayName || 'Estudiante Autor',
+          email: email
+        };
+        persistSession();
+        loginModal.close();
+        renderAdminPanel();
+        showToast('Sesión iniciada como ' + currentUser.name);
+        adminPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      // Make nav & footer links work smoothly in-place inside interactive preview
+      document.querySelectorAll('header nav a, footer a[href^="../"]').forEach(function (link) {
+        link.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          const href = link.getAttribute('href') || '';
+          if (href.includes('EnsayosCatalogo')) {
+            document.getElementById('ensayos').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            showToast('Mostrando catálogo de ensayos publicados');
+          } else if (href.includes('EstudiantesAutores')) {
+            if (currentUser) {
+              adminPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+              openLoginModal();
+            }
+          } else {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        });
+      });
+
+      const verTodasLink = document.querySelector('a[href="../portal-ensayos-catalogo/EnsayosCatalogo.html"].text-accent-teal');
+      if (verTodasLink) {
+        verTodasLink.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          essaysGrid.innerHTML = '';
+          essays.forEach(function (essay) {
+            const card = document.createElement('article');
+            card.setAttribute('data-component-id', 'card-action');
+            card.setAttribute('data-component-type', 'card');
+            card.setAttribute('data-component-variant', 'action');
+            card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md h-full';
+            card.innerHTML =
+              '<div class="flex flex-col gap-gutter-sm">' +
+                '<div class="flex flex-wrap items-center justify-between gap-gutter-xs">' +
+                  '<span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded bg-accent-teal-soft text-on-accent-teal-soft">' + escapeHtml(essay.category) + '</span>' +
+                  '<span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-on-accent-olive-soft"><span class="material-symbols-outlined text-body-md" aria-hidden="true">lock_open</span><span>Acceso abierto</span></span>' +
+                '</div>' +
+                '<div class="flex items-start gap-gutter-sm pt-gutter-xs">' +
+                  '<div class="w-10 h-10 rounded-full bg-accent-olive-soft text-on-accent-olive-soft flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span></div>' +
+                  '<h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary text-balance">' + escapeHtml(essay.title) + '</h3>' +
+                '</div>' +
+                '<div class="flex items-center gap-gutter-xs font-body text-body-md text-light-outline"><span class="material-symbols-outlined text-body-md text-accent-teal" aria-hidden="true">calendar_today</span><span class="tabular-nums">' + escapeHtml(essay.date) + ' · ' + escapeHtml(essay.authorName) + '</span></div>' +
+                '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">' + escapeHtml(essay.abstract) + '</p>' +
+              '</div>' +
+              '<footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">' +
+                '<button type="button" data-action="view" data-id="' + essay.id + '" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary-container font-body text-label-lg rounded hover:opacity-90 transition-opacity duration-state-change"><span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span><span>Visualizar</span></button>' +
+                '<button type="button" data-action="download" data-id="' + essay.id + '" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-success text-on-success font-body text-label-lg rounded hover:opacity-90 transition-opacity duration-state-change"><span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span><span>Descargar</span></button>' +
+              '</footer>';
+            essaysGrid.appendChild(card);
+          });
+          showToast('Mostrando todas las publicaciones (' + essays.length + ')');
+        });
+      }
+
+      // Carousel auto-rotation every 2 seconds
+      const carouselBox = document.getElementById('recommended-carousel');
+      carouselBox.addEventListener('mouseenter', function () { carouselPaused = true; });
+      carouselBox.addEventListener('mouseleave', function () { carouselPaused = false; });
+
+      window.setInterval(function () {
+        if (!carouselPaused) {
+          recommendedIndex = (recommendedIndex + 1) % Math.min(3, essays.length || 1);
+          renderCarousel();
+        }
+      }, 2000);
+
+      document.getElementById('carousel-prev').addEventListener('click', function () {
+        const len = Math.min(3, essays.length || 1);
+        recommendedIndex = (recommendedIndex - 1 + len) % len;
+        renderCarousel();
+      });
+      document.getElementById('carousel-next').addEventListener('click', function () {
+        const len = Math.min(3, essays.length || 1);
+        recommendedIndex = (recommendedIndex + 1) % len;
+        renderCarousel();
+      });
+      document.querySelectorAll('[data-slide-dot]').forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          recommendedIndex = Number(dot.getAttribute('data-slide-dot'));
+          renderCarousel();
+        });
+      });
+
+      essaysGrid.addEventListener('click', function (ev) {
+        const btn = ev.target.closest('button[data-action]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-id');
+        if (btn.getAttribute('data-action') === 'view') openEssayViewer(id);
+        else if (btn.getAttribute('data-action') === 'download') triggerEssayDownload(id);
+      });
+
+      adminOwnList.addEventListener('click', function (ev) {
+        const vBtn = ev.target.closest('button[data-admin-view]');
+        if (vBtn) { openEssayViewer(vBtn.getAttribute('data-admin-view')); return; }
+        const dBtn = ev.target.closest('button[data-admin-delete]');
+        if (dBtn) {
+          const delId = dBtn.getAttribute('data-admin-delete');
+          essays = essays.filter(function (e) { return e.id !== delId; });
+          persistEssays();
+          renderCarousel();
+          renderRecentEssays();
+          renderAdminPanel();
+          showToast('Ensayo eliminado de tu catálogo.');
+        }
+      });
+
+      document.getElementById('hero-student-login-trigger').addEventListener('click', function () {
+        if (currentUser) adminPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        else openLoginModal();
+      });
+      document.getElementById('btn-close-viewer').addEventListener('click', function () { viewerModal.close(); });
+      document.getElementById('btn-viewer-close-footer').addEventListener('click', function () { viewerModal.close(); });
+      document.getElementById('btn-viewer-download').addEventListener('click', function () {
+        if (currentViewingEssayId) triggerEssayDownload(currentViewingEssayId);
+      });
+      document.getElementById('btn-close-login').addEventListener('click', function () { loginModal.close(); });
+      document.getElementById('btn-cancel-login').addEventListener('click', function () { loginModal.close(); });
+      document.getElementById('btn-forgot-credentials').addEventListener('click', function () {
+        document.getElementById('forgot-help').classList.toggle('hidden');
+      });
+      document.getElementById('btn-confirm-ok').addEventListener('click', function () { confirmPopup.close(); });
+      document.getElementById('btn-logout').addEventListener('click', function () {
+        currentUser = null;
+        persistSession();
+        renderAdminPanel();
+        showToast('Sesión cerrada correctamente.');
+      });
+
+      document.getElementById('login-form').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        const email = document.getElementById('login-email').value.trim().toLowerCase();
+        if (email) loginWithEmail(email);
+      });
+
+      document.getElementById('upload-essay-form').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        if (!currentUser) return;
+        const title = document.getElementById('essay-title-input').value.trim();
+        const category = document.getElementById('essay-category-input').value;
+        const abstract = document.getElementById('essay-abstract-input').value.trim();
+        const contentRaw = document.getElementById('essay-content-input').value.trim();
+        const fileInput = document.getElementById('essay-file-input');
+        const pickedFile = fileInput.files && fileInput.files[0] ? fileInput.files[0].name : (title.replace(/\s+/g, '_').slice(0, 24) + '.pdf');
+
+        essays.unshift({
+          id: 'ess-' + Date.now(),
+          authorId: currentUser.id,
+          authorName: currentUser.name,
+          title: title,
+          category: category,
+          date: '2026',
+          fileName: pickedFile,
+          fileMeta: 'PDF · 6 págs.',
+          abstract: abstract,
+          sections: [{ heading: 'Texto del ensayo', text: contentRaw || abstract }]
+        });
+        persistEssays();
+        renderCarousel();
+        renderRecentEssays();
+        renderAdminPanel();
+        ev.target.reset();
+        confirmPopup.showModal();
+      });
+
+      renderCarousel();
+      renderRecentEssays();
+      renderAdminPanel();
+    })();
+  </script>
+
+
+</body></html>

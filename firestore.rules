@@ -1,0 +1,259 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: deny everything by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Primitive Helpers ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    // --- Validation Blueprints ---
+    function isValidCategory(category) {
+      return category in [
+        'Ingeniería Web',
+        'Ética y Sociedad',
+        'Educación Digital',
+        'Inteligencia Artificial'
+      ];
+    }
+
+    function isValidEssay(data) {
+      return data.keys().hasAll([
+          'authorId',
+          'authorName',
+          'title',
+          'category',
+          'date',
+          'fileName',
+          'fileMeta',
+          'abstract',
+          'content',
+          'visibility',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'authorId',
+          'authorName',
+          'title',
+          'category',
+          'date',
+          'fileName',
+          'fileMeta',
+          'abstract',
+          'content',
+          'visibility',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.authorId)
+        && data.authorId == request.auth.uid
+        && data.authorName is string && data.authorName.size() >= 2 && data.authorName.size() <= 120
+        && data.title is string && data.title.size() >= 3 && data.title.size() <= 200
+        && data.category is string && isValidCategory(data.category)
+        && data.date is string && data.date.size() >= 4 && data.date.size() <= 32
+        && data.fileName is string && data.fileName.size() >= 3 && data.fileName.size() <= 180
+        && data.fileMeta is string && data.fileMeta.size() >= 3 && data.fileMeta.size() <= 64
+        && data.abstract is string && data.abstract.size() >= 10 && data.abstract.size() <= 1200
+        && data.content is string && data.content.size() >= 10 && data.content.size() <= 50000
+        && data.visibility == 'public'
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidTopicsList(topics) {
+      return topics is list
+        && topics.size() <= 5
+        && (topics.size() == 0 || (topics[0] is string && topics[0].size() >= 2 && topics[0].size() <= 60));
+    }
+
+    function isValidAuthorProfile(data) {
+      return data.keys().hasAll([
+          'uid',
+          'name',
+          'career',
+          'bio',
+          'topics',
+          'visibility',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'name',
+          'career',
+          'bio',
+          'topics',
+          'visibility',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 120
+        && data.career is string && data.career.size() >= 2 && data.career.size() <= 120
+        && data.bio is string && data.bio.size() <= 500
+        && isValidTopicsList(data.topics)
+        && data.visibility == 'public'
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserPrivateProfile(data) {
+      return data.keys().hasAll([
+          'uid',
+          'name',
+          'email',
+          'career',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'name',
+          'email',
+          'career',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 120
+        && data.email is string && data.email.size() >= 5 && data.email.size() <= 200
+        && data.career is string && data.career.size() >= 2 && data.career.size() <= 120
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // --- Collection: /essays/{essayId} ---
+    match /essays/{essayId} {
+      allow get: if isValidId(essayId)
+        && (existing().visibility == 'public' || (isSignedIn() && existing().authorId == request.auth.uid));
+
+      allow list: if existing().visibility == 'public'
+        || (isSignedIn() && existing().authorId == request.auth.uid);
+
+      allow create: if isVerifiedUser()
+        && isValidId(essayId)
+        && isValidEssay(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(essayId)
+        && isValidEssay(incoming())
+        && existing().authorId == request.auth.uid
+        && incoming().authorId == existing().authorId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title',
+          'category',
+          'abstract',
+          'content',
+          'fileName',
+          'fileMeta',
+          'updatedAt'
+        ]);
+
+      allow delete: if isVerifiedUser()
+        && isValidId(essayId)
+        && existing().authorId == request.auth.uid;
+    }
+
+    // --- Collection: /authors/{authorId} ---
+    match /authors/{authorId} {
+      allow get: if isValidId(authorId) && existing().visibility == 'public';
+      allow list: if existing().visibility == 'public';
+
+      allow create: if isVerifiedUser()
+        && isValidId(authorId)
+        && authorId == request.auth.uid
+        && isValidAuthorProfile(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(authorId)
+        && authorId == request.auth.uid
+        && isValidAuthorProfile(incoming())
+        && existing().uid == request.auth.uid
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name',
+          'career',
+          'bio',
+          'topics',
+          'updatedAt'
+        ]);
+
+      allow delete: if isVerifiedUser()
+        && isValidId(authorId)
+        && authorId == request.auth.uid
+        && existing().uid == request.auth.uid;
+    }
+
+    // --- Collection: /users/{userId} (Private PII Isolated) ---
+    match /users/{userId} {
+      allow get: if isSignedIn()
+        && isValidId(userId)
+        && request.auth.uid == userId;
+
+      allow list: if false;
+
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && userId == request.auth.uid
+        && isValidUserPrivateProfile(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && userId == request.auth.uid
+        && isValidUserPrivateProfile(incoming())
+        && existing().uid == request.auth.uid
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name',
+          'email',
+          'career',
+          'updatedAt'
+        ]);
+
+      allow delete: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId;
+    }
+
+    // --- Connection Check Document ---
+    match /test/{docId} {
+      allow get: if docId == 'connection';
+    }
+  }
+}
